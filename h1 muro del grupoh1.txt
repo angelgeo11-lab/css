@@ -1,0 +1,10 @@
+<h1> muro del grupo</h1>
+<p> recados de la clase</p>
+<ul>
+  <li><b> Ana:</b> alguien tiene 
+      los apuntes de ayer? </li>
+  <li><b> Luis: </b> el viernes hay 
+      torneo de fut.</li>
+  <li><b> sofia: </b> ¡ya aprendí aa usar la terminal :D</li>
+</ul>
+<button> publicar recado </button>
