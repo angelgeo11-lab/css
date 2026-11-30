@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="estilos.css">
 <h1> muro del grupo</h1>
 <p> recados de la clase</p>
 <ul>
